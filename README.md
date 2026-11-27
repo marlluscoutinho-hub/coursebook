@@ -56,6 +56,8 @@ coursebook/
 ├── styles.css                  # Design System Paper & Ink Brutalism
 ├── app.js                      # Motor interativo com carregador modular (fetch v2) e eventos
 ├── schema/                     # Schemas JSON canônicos oficiais (course, module, lesson, lab, quiz...)
+├── skills/
+│   └── coursebook-builder/     # Agent Skill para transformar livros técnicos em cursos modulares no CourseBook
 ├── courses/
 │   ├── clrs-algoritmos/        # Curso 01: Algoritmos: Teoria e Prática (CLRS 3ª Ed.)
 │   │   ├── course.json         # Metadados do curso e citação formal da obra

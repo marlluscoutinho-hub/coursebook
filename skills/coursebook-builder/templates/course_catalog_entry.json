@@ -1,0 +1,12 @@
+{
+  "id": "slug-do-curso",
+  "title": "Título Oficial do Livro",
+  "author": "Nome do Autor ou Autores",
+  "coverTag": "ÁREA DE CONHECIMENTO (EX: ALGORITMOS / BANCO DE DADOS)",
+  "badge": "CANÔNICO",
+  "description": "Descrição detalhada do curso, escopo de aprendizado e transformação conceitual obtida pelo aluno.",
+  "modulesCount": 16,
+  "completedModules": 0,
+  "activeModuleId": 1,
+  "dataDir": "courses/slug-do-curso/data/"
+}
